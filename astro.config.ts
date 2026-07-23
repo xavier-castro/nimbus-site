@@ -12,7 +12,7 @@ const nimbusConfig = defineNimbusConfig({
   // CHANGE_ME: your project's name — used for <title>, the home H1, and OG.
   title: "Nimbus",
   // CHANGE_ME: a one-line description of your docs — used for meta + OG.
-  description: "Minimal starter consuming nimbus-docs.",
+  description: "A Nimbus documentation site scaffold.",
   locale: "en",
   github: null,
   socialImageAlt: "Nimbus documentation preview",
