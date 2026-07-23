@@ -5,9 +5,11 @@ allowBuilds:
   # pnpm 11
   esbuild: false
   sharp: false
+  workerd: false
 ignoredBuiltDependencies:
   # pnpm 10
   - esbuild
   - sharp
+  - workerd
 minimumReleaseAgeExclude:
   - '@cloudflare/nimbus-docs@0.7.0'
